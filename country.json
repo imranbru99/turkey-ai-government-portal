@@ -1,0 +1,913 @@
+{
+  "name": "Turkey",
+  "slug": "turkey",
+  "iso2": "TR",
+  "accent": "#E30A17",
+  "capital": "Ankara",
+  "officialName": "Republic of Türkiye",
+  "tagline": "Presidential cabinet and e-Devlet from Ankara",
+  "population": "≈85 million",
+  "departmentsOnline": 15,
+  "languages": [
+    "Turkish"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Follows the Ankara presidential cabinet under President Erdoğan",
+    "Uses e-Devlet, MHRS and e-Nabız",
+    "Routes by province, district and neighbourhood"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "interior",
+    "foreign",
+    "justice"
+  ],
+  "nationalFocus": "e-Devlet, MHRS appointments, e-Nabız records and the Ministry of National Education examinations.",
+  "geo": {
+    "levels": [
+      "Province",
+      "District",
+      "Neighbourhood"
+    ],
+    "regions": [
+      {
+        "name": "Ankara",
+        "districts": [
+          {
+            "name": "Çankaya",
+            "areas": [
+              "Kavaklıdere",
+              "Bahçelievler"
+            ]
+          },
+          {
+            "name": "Keçiören",
+            "areas": [
+              "Etlik"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Istanbul",
+        "districts": [
+          {
+            "name": "Fatih",
+            "areas": [
+              "Sultanahmet",
+              "Balat"
+            ]
+          },
+          {
+            "name": "Kadıköy",
+            "areas": [
+              "Moda",
+              "Caferağa"
+            ]
+          },
+          {
+            "name": "Üsküdar",
+            "areas": [
+              "Salacak"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Izmir",
+        "districts": [
+          {
+            "name": "Konak",
+            "areas": [
+              "Alsancak"
+            ]
+          },
+          {
+            "name": "Karşıyaka",
+            "areas": [
+              "Bostanlı"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bursa",
+        "districts": [
+          {
+            "name": "Osmangazi",
+            "areas": [
+              "Heykel"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Antalya",
+        "districts": [
+          {
+            "name": "Muratpaşa",
+            "areas": [
+              "Lara"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Adana",
+        "districts": [
+          {
+            "name": "Seyhan",
+            "areas": [
+              "Reşatbey"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gaziantep",
+        "districts": [
+          {
+            "name": "Şahinbey",
+            "areas": [
+              "Şahinbey"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Diyarbakır",
+        "districts": [
+          {
+            "name": "Sur",
+            "areas": [
+              "Sur"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trabzon",
+        "districts": [
+          {
+            "name": "Ortahisar",
+            "areas": [
+              "Ortahisar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Konya",
+        "districts": [
+          {
+            "name": "Selçuklu",
+            "areas": [
+              "Selçuklu"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and government and appoints the cabinet. There is no prime minister.",
+  "executive": "Checked 2 December 2026: Recep Tayyip Erdoğan is president of Türkiye and head of the presidential cabinet in Ankara. The office of prime minister was abolished in the 2018 constitutional change.",
+  "repoDescription": "Citizen desk for Turkey following the presidential cabinet in Ankara under President Recep Tayyip Erdoğan, including health, national education and e-Devlet. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.turkiye.gov.tr/",
+    "https://www.saglik.gov.tr/",
+    "https://www.meb.gov.tr/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry runs public hospitals, MHRS appointments and the e-Nabız personal health record.",
+      "services": [
+        {
+          "name": "MHRS appointment",
+          "description": "MHRS appointment is handled by Ministry of Health for a resident of Turkey."
+        },
+        {
+          "name": "e-Nabız record",
+          "description": "e-Nabız record is handled by Ministry of Health for a resident of Turkey."
+        },
+        {
+          "name": "Family medicine registration",
+          "description": "Family medicine registration is handled by Ministry of Health for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "MHRS appointment does not show the applicant in Turkey",
+        "e-Nabız record was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health record"
+      ],
+      "documentTips": [
+        "Start MHRS appointment only after the identity document matches the spelling held by Ministry of Health.",
+        "Keep the receipt for e-Nabız record; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File MHRS appointment",
+          "steps": [
+            {
+              "title": "Confirm MHRS appointment",
+              "body": "Check that Ministry of Health is the body that accepts MHRS appointment for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for MHRS appointment. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit MHRS appointment and save the reference number. Use it if you later ask about Family medicine registration."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of National Education",
+      "icon": "GraduationCap",
+      "description": "National education covers schools, the LGS and YKS examination system and diplomas.",
+      "services": [
+        {
+          "name": "LGS placement",
+          "description": "LGS placement is handled by Ministry of National Education for a resident of Turkey."
+        },
+        {
+          "name": "YKS result",
+          "description": "YKS result is handled by Ministry of National Education for a resident of Turkey."
+        },
+        {
+          "name": "School diploma",
+          "description": "School diploma is handled by Ministry of National Education for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "LGS placement does not show the applicant in Turkey",
+        "YKS result was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of National Education record"
+      ],
+      "documentTips": [
+        "Start LGS placement only after the identity document matches the spelling held by Ministry of National Education.",
+        "Keep the receipt for YKS result; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File LGS placement",
+          "steps": [
+            {
+              "title": "Confirm LGS placement",
+              "body": "Check that Ministry of National Education is the body that accepts LGS placement for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for LGS placement. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit LGS placement and save the reference number. Use it if you later ask about School diploma."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Treasury and Finance",
+      "icon": "Banknote",
+      "description": "Treasury and finance cover the budget, the Revenue Administration and customs. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Revenue Administration filing",
+          "description": "Revenue Administration filing is handled by Ministry of Treasury and Finance for a resident of Turkey."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Treasury and Finance for a resident of Turkey."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Treasury and Finance for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "Revenue Administration filing does not show the applicant in Turkey",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Treasury and Finance record"
+      ],
+      "documentTips": [
+        "Start Revenue Administration filing only after the identity document matches the spelling held by Ministry of Treasury and Finance.",
+        "Keep the receipt for Customs declaration; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Revenue Administration filing",
+          "steps": [
+            {
+              "title": "Confirm Revenue Administration filing",
+              "body": "Check that Ministry of Treasury and Finance is the body that accepts Revenue Administration filing for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Revenue Administration filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Revenue Administration filing and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior",
+      "icon": "Shield",
+      "description": "The interior ministry covers civil registration, the national identity card and provincial governors.",
+      "services": [
+        {
+          "name": "National identity card",
+          "description": "National identity card is handled by Ministry of the Interior for a resident of Turkey."
+        },
+        {
+          "name": "Address registration",
+          "description": "Address registration is handled by Ministry of the Interior for a resident of Turkey."
+        },
+        {
+          "name": "Provincial governor enquiry",
+          "description": "Provincial governor enquiry is handled by Ministry of the Interior for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "National identity card does not show the applicant in Turkey",
+        "Address registration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of the Interior record"
+      ],
+      "documentTips": [
+        "Start National identity card only after the identity document matches the spelling held by Ministry of the Interior.",
+        "Keep the receipt for Address registration; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National identity card",
+          "steps": [
+            {
+              "title": "Confirm National identity card",
+              "body": "Check that Ministry of the Interior is the body that accepts National identity card for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for National identity card. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit National identity card and save the reference number. Use it if you later ask about Provincial governor enquiry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "icon": "Globe",
+      "description": "Foreign affairs runs missions and consular help. Passports are issued through the interior population directorate and consulates.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Affairs for a resident of Turkey."
+        },
+        {
+          "name": "Document apostille",
+          "description": "Document apostille is handled by Ministry of Foreign Affairs for a resident of Turkey."
+        },
+        {
+          "name": "Mission appointment",
+          "description": "Mission appointment is handled by Ministry of Foreign Affairs for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Turkey",
+        "Document apostille was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs.",
+        "Keep the receipt for Document apostille; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs is the body that accepts Consular assistance for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Mission appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "Justice covers UYAP court files, notaries and criminal records. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "UYAP case file",
+          "description": "UYAP case file is handled by Ministry of Justice for a resident of Turkey."
+        },
+        {
+          "name": "Criminal record extract",
+          "description": "Criminal record extract is handled by Ministry of Justice for a resident of Turkey."
+        },
+        {
+          "name": "Notary act",
+          "description": "Notary act is handled by Ministry of Justice for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "UYAP case file does not show the applicant in Turkey",
+        "Criminal record extract was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice record"
+      ],
+      "documentTips": [
+        "Start UYAP case file only after the identity document matches the spelling held by Ministry of Justice.",
+        "Keep the receipt for Criminal record extract; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File UYAP case file",
+          "steps": [
+            {
+              "title": "Confirm UYAP case file",
+              "body": "Check that Ministry of Justice is the body that accepts UYAP case file for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for UYAP case file. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit UYAP case file and save the reference number. Use it if you later ask about Notary act."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of National Defence",
+      "icon": "Shield",
+      "description": "National defence directs the armed forces and military service records. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Military service record",
+          "description": "Military service record is handled by Ministry of National Defence for a resident of Turkey."
+        },
+        {
+          "name": "Recruitment enquiry",
+          "description": "Recruitment enquiry is handled by Ministry of National Defence for a resident of Turkey."
+        },
+        {
+          "name": "Service certificate",
+          "description": "Service certificate is handled by Ministry of National Defence for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "Military service record does not show the applicant in Turkey",
+        "Recruitment enquiry was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of National Defence record"
+      ],
+      "documentTips": [
+        "Start Military service record only after the identity document matches the spelling held by Ministry of National Defence.",
+        "Keep the receipt for Recruitment enquiry; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service record",
+          "steps": [
+            {
+              "title": "Confirm Military service record",
+              "body": "Check that Ministry of National Defence is the body that accepts Military service record for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Military service record. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Military service record and save the reference number. Use it if you later ask about Service certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture and Forestry",
+      "icon": "Wheat",
+      "description": "Agriculture and forestry cover farmer registration, animal health and forests. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "ÇKS farmer registration",
+          "description": "ÇKS farmer registration is handled by Ministry of Agriculture and Forestry for a resident of Turkey."
+        },
+        {
+          "name": "Animal-health certificate",
+          "description": "Animal-health certificate is handled by Ministry of Agriculture and Forestry for a resident of Turkey."
+        },
+        {
+          "name": "Forestry permit",
+          "description": "Forestry permit is handled by Ministry of Agriculture and Forestry for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "ÇKS farmer registration does not show the applicant in Turkey",
+        "Animal-health certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture and Forestry record"
+      ],
+      "documentTips": [
+        "Start ÇKS farmer registration only after the identity document matches the spelling held by Ministry of Agriculture and Forestry.",
+        "Keep the receipt for Animal-health certificate; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ÇKS farmer registration",
+          "steps": [
+            {
+              "title": "Confirm ÇKS farmer registration",
+              "body": "Check that Ministry of Agriculture and Forestry is the body that accepts ÇKS farmer registration for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for ÇKS farmer registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit ÇKS farmer registration and save the reference number. Use it if you later ask about Forestry permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy and Natural Resources",
+      "icon": "Zap",
+      "description": "Energy and natural resources cover electricity, mining and petroleum licences. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Electricity connection",
+          "description": "Electricity connection is handled by Ministry of Energy and Natural Resources for a resident of Turkey."
+        },
+        {
+          "name": "Mining licence",
+          "description": "Mining licence is handled by Ministry of Energy and Natural Resources for a resident of Turkey."
+        },
+        {
+          "name": "Fuel notice",
+          "description": "Fuel notice is handled by Ministry of Energy and Natural Resources for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "Electricity connection does not show the applicant in Turkey",
+        "Mining licence was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Energy and Natural Resources record"
+      ],
+      "documentTips": [
+        "Start Electricity connection only after the identity document matches the spelling held by Ministry of Energy and Natural Resources.",
+        "Keep the receipt for Mining licence; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity connection",
+          "steps": [
+            {
+              "title": "Confirm Electricity connection",
+              "body": "Check that Ministry of Energy and Natural Resources is the body that accepts Electricity connection for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Electricity connection. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Electricity connection and save the reference number. Use it if you later ask about Fuel notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport and Infrastructure",
+      "icon": "Train",
+      "description": "Transport and infrastructure cover roads, rail, aviation and the driver document.",
+      "services": [
+        {
+          "name": "Driver document",
+          "description": "Driver document is handled by Ministry of Transport and Infrastructure for a resident of Turkey."
+        },
+        {
+          "name": "High-speed rail claim",
+          "description": "High-speed rail claim is handled by Ministry of Transport and Infrastructure for a resident of Turkey."
+        },
+        {
+          "name": "Aviation licence query",
+          "description": "Aviation licence query is handled by Ministry of Transport and Infrastructure for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "Driver document does not show the applicant in Turkey",
+        "High-speed rail claim was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Transport and Infrastructure record"
+      ],
+      "documentTips": [
+        "Start Driver document only after the identity document matches the spelling held by Ministry of Transport and Infrastructure.",
+        "Keep the receipt for High-speed rail claim; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Driver document",
+          "steps": [
+            {
+              "title": "Confirm Driver document",
+              "body": "Check that Ministry of Transport and Infrastructure is the body that accepts Driver document for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Driver document. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Driver document and save the reference number. Use it if you later ask about Aviation licence query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "Ministry of Environment, Urbanization and Climate Change",
+      "icon": "Trees",
+      "description": "Environment, urbanisation and climate cover building permits, EIA and title-deed coordination with the land registry.",
+      "services": [
+        {
+          "name": "Building permit",
+          "description": "Building permit is handled by Ministry of Environment, Urbanization and Climate Change for a resident of Turkey."
+        },
+        {
+          "name": "EIA file",
+          "description": "EIA file is handled by Ministry of Environment, Urbanization and Climate Change for a resident of Turkey."
+        },
+        {
+          "name": "Title-deed query",
+          "description": "Title-deed query is handled by Ministry of Environment, Urbanization and Climate Change for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "Building permit does not show the applicant in Turkey",
+        "EIA file was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Environment, Urbanization and Climate Change record"
+      ],
+      "documentTips": [
+        "Start Building permit only after the identity document matches the spelling held by Ministry of Environment, Urbanization and Climate Change.",
+        "Keep the receipt for EIA file; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Building permit",
+          "steps": [
+            {
+              "title": "Confirm Building permit",
+              "body": "Check that Ministry of Environment, Urbanization and Climate Change is the body that accepts Building permit for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Building permit. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Building permit and save the reference number. Use it if you later ask about Title-deed query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "family",
+      "name": "Ministry of Family and Social Services",
+      "icon": "HandHeart",
+      "description": "Family and social services cover social assistance and disability and older-person support.",
+      "services": [
+        {
+          "name": "Social assistance",
+          "description": "Social assistance is handled by Ministry of Family and Social Services for a resident of Turkey."
+        },
+        {
+          "name": "Disability report pointer",
+          "description": "Disability report pointer is handled by Ministry of Family and Social Services for a resident of Turkey."
+        },
+        {
+          "name": "Older-person care",
+          "description": "Older-person care is handled by Ministry of Family and Social Services for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "Social assistance does not show the applicant in Turkey",
+        "Disability report pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Family and Social Services record"
+      ],
+      "documentTips": [
+        "Start Social assistance only after the identity document matches the spelling held by Ministry of Family and Social Services.",
+        "Keep the receipt for Disability report pointer; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social assistance",
+          "steps": [
+            {
+              "title": "Confirm Social assistance",
+              "body": "Check that Ministry of Family and Social Services is the body that accepts Social assistance for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Social assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Social assistance and save the reference number. Use it if you later ask about Older-person care."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Labour and Social Security",
+      "icon": "Briefcase",
+      "description": "Labour and social security cover SGK social security and labour inspection. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "SGK registration",
+          "description": "SGK registration is handled by Ministry of Labour and Social Security for a resident of Turkey."
+        },
+        {
+          "name": "Retirement file",
+          "description": "Retirement file is handled by Ministry of Labour and Social Security for a resident of Turkey."
+        },
+        {
+          "name": "Labour inspection complaint",
+          "description": "Labour inspection complaint is handled by Ministry of Labour and Social Security for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "SGK registration does not show the applicant in Turkey",
+        "Retirement file was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Labour and Social Security record"
+      ],
+      "documentTips": [
+        "Start SGK registration only after the identity document matches the spelling held by Ministry of Labour and Social Security.",
+        "Keep the receipt for Retirement file; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SGK registration",
+          "steps": [
+            {
+              "title": "Confirm SGK registration",
+              "body": "Check that Ministry of Labour and Social Security is the body that accepts SGK registration for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for SGK registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit SGK registration and save the reference number. Use it if you later ask about Labour inspection complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "industry",
+      "name": "Ministry of Industry and Technology",
+      "icon": "Factory",
+      "description": "Industry and technology cover organised industrial zones and technology incentives.",
+      "services": [
+        {
+          "name": "Organised industrial zone plot",
+          "description": "Organised industrial zone plot is handled by Ministry of Industry and Technology for a resident of Turkey."
+        },
+        {
+          "name": "Technology incentive",
+          "description": "Technology incentive is handled by Ministry of Industry and Technology for a resident of Turkey."
+        },
+        {
+          "name": "Standards query",
+          "description": "Standards query is handled by Ministry of Industry and Technology for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "Organised industrial zone plot does not show the applicant in Turkey",
+        "Technology incentive was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Industry and Technology record"
+      ],
+      "documentTips": [
+        "Start Organised industrial zone plot only after the identity document matches the spelling held by Ministry of Industry and Technology.",
+        "Keep the receipt for Technology incentive; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Organised industrial zone plot",
+          "steps": [
+            {
+              "title": "Confirm Organised industrial zone plot",
+              "body": "Check that Ministry of Industry and Technology is the body that accepts Organised industrial zone plot for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Organised industrial zone plot. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Organised industrial zone plot and save the reference number. Use it if you later ask about Standards query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "trade",
+      "name": "Ministry of Trade",
+      "icon": "Briefcase",
+      "description": "Trade covers companies, consumer protection and foreign trade. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Company registration",
+          "description": "Company registration is handled by Ministry of Trade for a resident of Turkey."
+        },
+        {
+          "name": "Consumer complaint",
+          "description": "Consumer complaint is handled by Ministry of Trade for a resident of Turkey."
+        },
+        {
+          "name": "Export registration",
+          "description": "Export registration is handled by Ministry of Trade for a resident of Turkey."
+        }
+      ],
+      "commonIssues": [
+        "Company registration does not show the applicant in Turkey",
+        "Consumer complaint was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Trade record"
+      ],
+      "documentTips": [
+        "Start Company registration only after the identity document matches the spelling held by Ministry of Trade.",
+        "Keep the receipt for Consumer complaint; local counters in Turkey ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Company registration",
+          "steps": [
+            {
+              "title": "Confirm Company registration",
+              "body": "Check that Ministry of Trade is the body that accepts Company registration for a resident of Turkey, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Company registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Company registration and save the reference number. Use it if you later ask about Export registration."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
